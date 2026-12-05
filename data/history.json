@@ -1227,26 +1227,26 @@
     {
       "date": "2026-12-05",
       "component": "admin",
-      "up": 7,
-      "total": 7
+      "up": 8,
+      "total": 8
     },
     {
       "date": "2026-12-05",
       "component": "api",
-      "up": 7,
-      "total": 7
+      "up": 8,
+      "total": 8
     },
     {
       "date": "2026-12-05",
       "component": "ingestion",
-      "up": 7,
-      "total": 7
+      "up": 8,
+      "total": 8
     },
     {
       "date": "2026-12-05",
       "component": "marketing",
-      "up": 7,
-      "total": 7
+      "up": 8,
+      "total": 8
     }
   ]
 }
