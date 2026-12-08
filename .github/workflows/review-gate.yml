@@ -53,6 +53,7 @@ on:
     types: [opened, synchronize, reopened, ready_for_review, edited, labeled]
 
 permissions:
+  actions: read
   contents: read
   pull-requests: write
   # r36: the last-resort legacy failure-status fallback (checks-API outage)
