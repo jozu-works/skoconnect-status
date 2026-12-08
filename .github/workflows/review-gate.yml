@@ -30,6 +30,7 @@ name: review-gate
 # malformed/partial/finding-bearing artifact) FAILs the gate closed — the
 # internal fallback that used to absorb engine-down is disabled.
 on:
+  workflow_dispatch:
   pull_request_target:
     branches: [main, develop]
     # Gate round 4 (HIGH): 'edited' re-runs the gate when a PR's BASE
