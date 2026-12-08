@@ -53,3 +53,7 @@ is stricter: HTTP 200 + `status:"ok"` from the health endpoint.
 
 Trello SkoConnect #253, Paperclip JOZ-14. Companion monitoring card: #254
 (external uptime monitoring, feeds this page long-term).
+
+## Codex engine pilot (E2E validation)
+
+Throwaway validation PR for the codex-engine-pilot gate round, Dec 8 2026.
