@@ -1323,26 +1323,26 @@
     {
       "date": "2026-12-09",
       "component": "admin",
-      "up": 90,
-      "total": 90
+      "up": 91,
+      "total": 91
     },
     {
       "date": "2026-12-09",
       "component": "api",
-      "up": 90,
-      "total": 90
+      "up": 91,
+      "total": 91
     },
     {
       "date": "2026-12-09",
       "component": "ingestion",
-      "up": 88,
-      "total": 90
+      "up": 89,
+      "total": 91
     },
     {
       "date": "2026-12-09",
       "component": "marketing",
-      "up": 90,
-      "total": 90
+      "up": 91,
+      "total": 91
     }
   ]
 }
