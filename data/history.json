@@ -1419,26 +1419,26 @@
     {
       "date": "2026-12-13",
       "component": "admin",
-      "up": 45,
-      "total": 46
+      "up": 46,
+      "total": 47
     },
     {
       "date": "2026-12-13",
       "component": "api",
-      "up": 45,
-      "total": 46
+      "up": 46,
+      "total": 47
     },
     {
       "date": "2026-12-13",
       "component": "ingestion",
-      "up": 45,
-      "total": 46
+      "up": 46,
+      "total": 47
     },
     {
       "date": "2026-12-13",
       "component": "marketing",
-      "up": 45,
-      "total": 46
+      "up": 46,
+      "total": 47
     }
   ]
 }
