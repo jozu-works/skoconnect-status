@@ -1563,26 +1563,26 @@
     {
       "date": "2026-12-19",
       "component": "admin",
-      "up": 8,
-      "total": 8
+      "up": 9,
+      "total": 9
     },
     {
       "date": "2026-12-19",
       "component": "api",
-      "up": 8,
-      "total": 8
+      "up": 9,
+      "total": 9
     },
     {
       "date": "2026-12-19",
       "component": "ingestion",
-      "up": 8,
-      "total": 8
+      "up": 9,
+      "total": 9
     },
     {
       "date": "2026-12-19",
       "component": "marketing",
-      "up": 8,
-      "total": 8
+      "up": 9,
+      "total": 9
     }
   ]
 }
