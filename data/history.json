@@ -1827,26 +1827,26 @@
     {
       "date": "2026-12-30",
       "component": "admin",
-      "up": 90,
-      "total": 90
+      "up": 91,
+      "total": 91
     },
     {
       "date": "2026-12-30",
       "component": "api",
-      "up": 90,
-      "total": 90
+      "up": 91,
+      "total": 91
     },
     {
       "date": "2026-12-30",
       "component": "ingestion",
-      "up": 90,
-      "total": 90
+      "up": 91,
+      "total": 91
     },
     {
       "date": "2026-12-30",
       "component": "marketing",
-      "up": 90,
-      "total": 90
+      "up": 91,
+      "total": 91
     }
   ]
 }
