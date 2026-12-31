@@ -1851,26 +1851,26 @@
     {
       "date": "2026-12-31",
       "component": "admin",
-      "up": 65,
-      "total": 65
+      "up": 66,
+      "total": 66
     },
     {
       "date": "2026-12-31",
       "component": "api",
-      "up": 65,
-      "total": 65
+      "up": 66,
+      "total": 66
     },
     {
       "date": "2026-12-31",
       "component": "ingestion",
-      "up": 65,
-      "total": 65
+      "up": 66,
+      "total": 66
     },
     {
       "date": "2026-12-31",
       "component": "marketing",
-      "up": 65,
-      "total": 65
+      "up": 66,
+      "total": 66
     }
   ]
 }
