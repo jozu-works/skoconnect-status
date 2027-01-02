@@ -1899,26 +1899,26 @@
     {
       "date": "2027-01-02",
       "component": "admin",
-      "up": 66,
-      "total": 67
+      "up": 67,
+      "total": 68
     },
     {
       "date": "2027-01-02",
       "component": "api",
-      "up": 66,
-      "total": 67
+      "up": 67,
+      "total": 68
     },
     {
       "date": "2027-01-02",
       "component": "ingestion",
-      "up": 66,
-      "total": 67
+      "up": 67,
+      "total": 68
     },
     {
       "date": "2027-01-02",
       "component": "marketing",
-      "up": 66,
-      "total": 67
+      "up": 67,
+      "total": 68
     }
   ]
 }
