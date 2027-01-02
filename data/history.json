@@ -1900,25 +1900,25 @@
       "date": "2027-01-02",
       "component": "admin",
       "up": 14,
-      "total": 14
+      "total": 15
     },
     {
       "date": "2027-01-02",
       "component": "api",
       "up": 14,
-      "total": 14
+      "total": 15
     },
     {
       "date": "2027-01-02",
       "component": "ingestion",
       "up": 14,
-      "total": 14
+      "total": 15
     },
     {
       "date": "2027-01-02",
       "component": "marketing",
       "up": 14,
-      "total": 14
+      "total": 15
     }
   ]
 }
